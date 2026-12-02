@@ -181,7 +181,7 @@ const Curitiba = ({ comFormulario = false }: { comFormulario?: boolean }) => {
       </main>
 
       <footer className="bg-slate py-8 text-center font-body text-xs text-cream-dark/50 px-6">
-        New Age Derma · Dr. Fabricio Dall'Igna · {ENDERECO} · Também atendemos em Balneário Camboriú (quinta e sexta)
+        New Age Derma · Dr. Fabricio Dall'Igna · {ENDERECO} · Também atendemos em Balneário Camboriú (às quintas-feiras)
       </footer>
 
       <Suspense fallback={null}>
