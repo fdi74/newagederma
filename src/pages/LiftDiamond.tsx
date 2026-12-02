@@ -448,7 +448,7 @@ style={{ width: "100%", height: 280, objectFit: "cover", display: "block" }}
 <div className="ld-cta-photo">
 <div className="ld-cta-locations">
 <a
-href="https://maps.app.goo.gl/ZGymksmYAyDT7ZWD7?g_st=ic"
+href="https://www.google.com/maps/search/?api=1&query=Opers+Coworking+de+Saude+Balneario+Camboriu&query_place_id=ChIJ_Ru8bVTJ2JQR3NSMK9qRhsU"
 target="_blank"
 rel="noopener noreferrer"
 className="ld-location-card"
@@ -456,7 +456,7 @@ className="ld-location-card"
 <span className="ld-location-pin">📍</span>
 <span className="ld-location-info">
 <span className="ld-location-name">Balneário Camboriú</span>
-<span className="ld-location-address">Rua Miguel Matte, 687 – Sala 1605, Pioneiros</span>
+<span className="ld-location-address">Rua Julieta Lins, 330 – Opers, Pioneiros</span>
 </span>
 </a>
 <a
